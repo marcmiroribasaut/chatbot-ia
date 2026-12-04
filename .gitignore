@@ -1,0 +1,7 @@
+.venv/
+.env
+historial.json
+modelos.py
+__pycache__/
+*.pyc
+.vscode/
